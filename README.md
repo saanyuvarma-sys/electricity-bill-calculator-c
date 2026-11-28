@@ -1,7 +1,7 @@
-# 💡 Electricity Bill Calculator (C) ✨🌸
+# 💡 Electricity Bill Calculator (C) ✨🌿
 
-![C](https://img.shields.io/badge/C-F472B6?style=for-the-badge&logo=c&logoColor=white)
-![CLI](https://img.shields.io/badge/Cute%20CLI-Billing%20App-C084FC?style=for-the-badge)
+![C](https://img.shields.io/badge/C-0284C7?style=for-the-badge&logo=c&logoColor=white)
+![CLI](https://img.shields.io/badge/Cute%20CLI-Billing%20App-0EA5E9?style=for-the-badge)
 
 > *"Me pretending I didn't leave the fairy lights, AC, and laptop charging all night when the bill arrives:"* ⚡💅
 
@@ -11,7 +11,7 @@
 
 ---
 
-## 🌸 About This Project
+## 🌿 About This Project
 
 `electricity_bill_calculator.c` is a neat C console program that calculates monthly electricity bills cleanly and accurately. It takes customer details (name, meter number, units consumed), applies a **4-tier progressive slab tariff**, adds a **₹50 fixed charge**, and prints a tidy itemized bill. ✨
 
@@ -19,11 +19,11 @@
 
 | Units Consumed | Rate per Unit |
 | --- | --- |
-| 🌸 `0 – 100` units | ₹1.5 / unit |
+| 🌿 `0 – 100` units | ₹1.5 / unit |
 | 🌺 `101 – 200` units | ₹2.5 / unit |
-| 🌷 `201 – 300` units | ₹4.0 / unit |
+| 💠 `201 – 300` units | ₹4.0 / unit |
 | ⚡ `Above 300` units | ₹6.0 / unit |
-| 💖 **Fixed Charge** | **₹50.00** |
+| ✨ **Fixed Charge** | **₹50.00** |
 
 ## 📁 Files Inside
 
