@@ -1,6 +1,6 @@
-# 💡 Electricity Bill Calculator (C)
+# 💡 Electricity Bill Calculator (C) ✨
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 A console-based C application that computes monthly electricity bills using progressive slab-wise unit tariffs and fixed meter charges.
 
@@ -30,6 +30,8 @@ gcc electricity_bill_calculator.c -o electricity_bill_calculator
 ./electricity_bill_calculator
 ```
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/HLB0nLA36GCCo6JuB5/giphy.gif" width="220" alt="electricity-bill-calculator-c preview" />
+  <img src="https://media.giphy.com/media/HLB0nLA36GCCo6JuB5/giphy.gif" width="240" alt="electricity-bill-calculator-c preview" />
 </p>
