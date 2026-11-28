@@ -1,36 +1,29 @@
-# 💡 Electricity Bill Calculator (C) ✨🌸
+# Electricity Bill Calculator (C)
 
-![C](https://img.shields.io/badge/C-F472B6?style=for-the-badge&logo=c&logoColor=white)
-![CLI](https://img.shields.io/badge/Cute%20CLI-Billing%20App-C084FC?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 
-> *"Me pretending I didn't leave the fairy lights, AC, and laptop charging all night when the bill arrives:"* ⚡💅
+A console-based C application that computes monthly electricity bills using progressive slab-wise unit tariffs and fixed meter charges.
 
-<p align="center">
-  <img src="https://media.giphy.com/media/fXhSNGS1JXYmHjlKCp/giphy.gif" width="260" alt="Electricity bill meme" />
-</p>
+## Overview
 
----
+`electricity_bill_calculator.c` accepts customer details (name, meter number, and units consumed), calculates tiered energy charges across four consumption slabs, adds a fixed charge of ₹50, and outputs an itemized bill summary.
 
-## 🌸 About This Project
+## Tariff Structure
 
-`electricity_bill_calculator.c` is a neat C console program that calculates monthly electricity bills cleanly and accurately. It takes customer details (name, meter number, units consumed), applies a **4-tier progressive slab tariff**, adds a **₹50 fixed charge**, and prints a tidy itemized bill. ✨
-
-## 📊 Tariff Slabs
-
-| Units Consumed | Rate per Unit |
+| Consumption Slab | Rate per Unit |
 | --- | --- |
-| 🌸 `0 – 100` units | ₹1.5 / unit |
-| 🌺 `101 – 200` units | ₹2.5 / unit |
-| 🌷 `201 – 300` units | ₹4.0 / unit |
-| ⚡ `Above 300` units | ₹6.0 / unit |
-| ✨ **Fixed Charge** | **₹50.00** |
+| 0 – 100 units | ₹1.50 / unit |
+| 101 – 200 units | ₹2.50 / unit |
+| 201 – 300 units | ₹4.00 / unit |
+| Above 300 units | ₹6.00 / unit |
+| **Fixed Charge** | **₹50.00** |
 
-## 📁 Files Inside
+## Repository Structure
 
-- `electricity_bill_calculator.c` — C source code
-- `LICENSE` — Repository license
+- `electricity_bill_calculator.c` — C source implementation
+- `LICENSE` — License file
 
-## ▶️ Compile & Run
+## Build & Run
 
 ```bash
 gcc electricity_bill_calculator.c -o electricity_bill_calculator
