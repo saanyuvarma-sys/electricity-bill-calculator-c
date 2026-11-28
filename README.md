@@ -4,11 +4,11 @@
 
 A console-based C application that computes monthly electricity bills using progressive slab-wise unit tariffs and fixed meter charges.
 
-## Overview
+## 📌 Overview
 
 `electricity_bill_calculator.c` accepts customer details (name, meter number, and units consumed), calculates tiered energy charges across four consumption slabs, adds a fixed charge of ₹50, and outputs an itemized bill summary.
 
-## Tariff Structure
+## 📊 Tariff Structure
 
 | Consumption Slab | Rate per Unit |
 | --- | --- |
@@ -18,12 +18,12 @@ A console-based C application that computes monthly electricity bills using prog
 | Above 300 units | ₹6.00 / unit |
 | **Fixed Charge** | **₹50.00** |
 
-## Repository Structure
+## 📁 Repository Structure
 
 - `electricity_bill_calculator.c` — C source implementation
 - `LICENSE` — License file
 
-## Build & Run
+## ▶️ Build & Run
 
 ```bash
 gcc electricity_bill_calculator.c -o electricity_bill_calculator
@@ -31,5 +31,5 @@ gcc electricity_bill_calculator.c -o electricity_bill_calculator
 ```
 
 <p align="center">
-  <img src="https://media.giphy.com/media/HLB0nLA36GCCo6JuB5/giphy.gif" width="260" alt="electricity-bill-calculator-c preview" />
+  <img src="https://media.giphy.com/media/HLB0nLA36GCCo6JuB5/giphy.gif" width="220" alt="electricity-bill-calculator-c preview" />
 </p>
