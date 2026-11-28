@@ -6,7 +6,7 @@
 > *"Me checking my electricity bill after leaving the AC and PC running all night:"* ⚡😭
 
 <p align="center">
-  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="320" alt="Math calculation meme" />
+  <img src="https://api.memegen.link/images/fine/AC_running_above_300_units/6_rupees_per_unit_is_fine.png" width="320" alt="Math calculation meme" />
 </p>
 
 ---
