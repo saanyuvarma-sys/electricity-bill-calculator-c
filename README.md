@@ -6,7 +6,7 @@
 > *"Me pretending I didn't leave the fairy lights, AC, and laptop charging all night when the bill arrives:"* ⚡💅
 
 <p align="center">
-  <img src="https://api.memegen.link/images/fine/AC_and_fairy_lights_on_all_month/6_rupees_per_unit_is_totally_fine.png" width="380" alt="Electricity bill meme" />
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="Electricity bill meme" />
 </p>
 
 ---
